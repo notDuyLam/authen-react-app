@@ -1,5 +1,5 @@
 import type { AxiosError } from "axios";
-import { useMe, useLogout } from "@/lib/authHooks";
+import { useMe, useLogout } from "@/hooks/authHooks";
 import { getAccessToken, getRefreshToken } from "@/lib/authStorage";
 import { Button } from "@/components/ui/button";
 import {

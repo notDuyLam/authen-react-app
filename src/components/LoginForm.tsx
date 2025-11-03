@@ -3,7 +3,7 @@ import { yupResolver } from "@hookform/resolvers/yup";
 import type { AxiosError } from "axios";
 import { useNavigate } from "react-router-dom";
 import { loginSchema, type LoginFormData } from "@/schemas/auth";
-import { useLogin } from "@/lib/authHooks";
+import { useLogin } from "@/hooks/authHooks";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";

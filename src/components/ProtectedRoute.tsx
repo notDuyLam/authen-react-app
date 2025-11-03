@@ -1,6 +1,6 @@
 import { Navigate } from "react-router-dom";
-import { useMe } from "@/lib/authHooks";
-import { useSessionGate } from "@/lib/useSessionGate";
+import { useMe } from "@/hooks/authHooks";
+import { useSessionGate } from "@/hooks/useSessionGate";
 
 interface ProtectedRouteProps {
   children: React.ReactNode;
